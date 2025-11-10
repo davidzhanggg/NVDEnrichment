@@ -1,0 +1,6 @@
+# Ignore large data files
+*.tar.gz
+*.zip
+*.tar
+*.gz
+*.csv
