@@ -2,5 +2,6 @@
 *.tar.gz
 *.zip
 *.tar
-*.gz
-*.csv
+
+# But DO include .json.gz
+!*.json.gz
