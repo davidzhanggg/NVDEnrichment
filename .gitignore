@@ -5,3 +5,5 @@
 
 # But DO include .json.gz
 !*.json.gz
+
+*.pkl
