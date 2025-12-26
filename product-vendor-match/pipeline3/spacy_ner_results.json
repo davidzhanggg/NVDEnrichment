@@ -1,0 +1,16 @@
+{
+  "model": "spaCy NER (baseline)",
+  "architecture": "Transition-based NER",
+  "training": {
+    "epochs": 20,
+    "batch_size": 32,
+    "dropout": 0.2,
+    "train_examples": 109665,
+    "best_val_f1": 0.8217080575512437
+  },
+  "test": {
+    "precision": 0.8299926780157423,
+    "recall": 0.7928050006556804,
+    "f1": 0.8109727469874132
+  }
+}

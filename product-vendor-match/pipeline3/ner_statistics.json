@@ -1,0 +1,29 @@
+{
+  "train": {
+    "total_cves": 109665,
+    "cves_with_entities": 94615,
+    "cves_without_entities": 15050,
+    "total_entities": 231701,
+    "vendor_entities": 83174,
+    "product_entities": 148527,
+    "skipped_invalid": 0
+  },
+  "val": {
+    "total_cves": 16287,
+    "cves_with_entities": 14361,
+    "cves_without_entities": 1926,
+    "total_entities": 27512,
+    "vendor_entities": 10402,
+    "product_entities": 17110,
+    "skipped_invalid": 0
+  },
+  "test": {
+    "total_cves": 14116,
+    "cves_with_entities": 12160,
+    "cves_without_entities": 1956,
+    "total_entities": 23363,
+    "vendor_entities": 8301,
+    "product_entities": 15062,
+    "skipped_invalid": 0
+  }
+}
