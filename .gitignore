@@ -6,4 +6,18 @@
 # But DO include .json.gz
 !*.json.gz
 
+# Trained models / checkpoints
+product-vendor-match/pipeline3/ner_bert-base-uncased/
+product-vendor-match/pipeline3/ner_transformer_bert-base_model/
+product-vendor-match/pipeline3/ner_spacy_model/
+product-vendor-match/pipeline3/ner_spacy_model_best/
+
+# General ML artifacts
+*.pt
+*.bin
+*.ckpt
 *.pkl
+*.model
+*.log
+*.jsonl
+checkpoints/
