@@ -21,3 +21,9 @@ product-vendor-match/pipeline3/ner_spacy_model_best/
 *.log
 *.jsonl
 checkpoints/
+
+# NER training data (too large for Git - regenerate with notebooks)
+product-vendor-match/pipeline3/ner_train.json
+product-vendor-match/pipeline3/ner_val.json
+product-vendor-match/pipeline3/ner_test.json
+product-vendor-match/pipeline3/ner_data.pkl
