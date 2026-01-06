@@ -1,0 +1,16 @@
+{
+  "model": "bert-base-uncased",
+  "architecture": "Transformer (Token Classification)",
+  "parameters": 108895493,
+  "training": {
+    "epochs": 3,
+    "batch_size": 1,
+    "learning_rate": 2e-05,
+    "train_examples": 109665
+  },
+  "test": {
+    "precision": 0.7942165433759247,
+    "recall": 0.8379972504323917,
+    "f1": 0.8155197341447098
+  }
+}
