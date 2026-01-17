@@ -11,6 +11,8 @@ product-vendor-match/pipeline3/ner_bert-base-uncased/
 product-vendor-match/pipeline3/ner_transformer_bert-base_model/
 product-vendor-match/pipeline3/ner_spacy_model/
 product-vendor-match/pipeline3/ner_spacy_model_best/
+product-vendor-match/pipeline3/ner_securebert/
+product-vendor-match/pipeline3/ner_securebert_final/
 
 # General ML artifacts
 *.pt

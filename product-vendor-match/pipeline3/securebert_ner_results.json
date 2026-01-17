@@ -1,0 +1,16 @@
+{
+  "model": "ehsanaghaei/SecureBERT",
+  "architecture": "SecureBERT (Security-focused BERT)",
+  "parameters": 124058885,
+  "training": {
+    "epochs": 3,
+    "batch_size": 1,
+    "learning_rate": 2e-05,
+    "train_examples": 109665
+  },
+  "test": {
+    "precision": 0.8083186718996707,
+    "recall": 0.8415367274093556,
+    "f1": 0.8245932948296094
+  }
+}
