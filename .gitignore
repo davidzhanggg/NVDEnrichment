@@ -2,9 +2,7 @@
 *.tar.gz
 *.zip
 *.tar
-
-# But DO include .json.gz
-!*.json.gz
+*.npy
 
 # Trained models / checkpoints
 product-vendor-match/pipeline3/ner_bert-base-uncased/
@@ -14,6 +12,7 @@ product-vendor-match/pipeline3/ner_spacy_model_best/
 product-vendor-match/pipeline3/ner_securebert/
 product-vendor-match/pipeline3/ner_securebert_final/
 product-vendor-match/pipeline3/ner_securebert_model/
+CVE-Enricher/
 
 # General ML artifacts
 *.pt
@@ -23,4 +22,6 @@ product-vendor-match/pipeline3/ner_securebert_model/
 *.model
 *.log
 *.jsonl
+*.json.gz
+*.csv
 checkpoints/

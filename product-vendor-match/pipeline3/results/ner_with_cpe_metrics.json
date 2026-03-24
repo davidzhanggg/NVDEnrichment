@@ -1,0 +1,204 @@
+{
+  "dataset": "Q2 2025",
+  "evaluation_type": "CPE-enriched",
+  "total_cves_evaluated": 3820,
+  "total_cves_in_dataset": 11696,
+  "enrichment_stats": {
+    "spacy": {
+      "total_predictions": 11289,
+      "vendor_corrections": 233,
+      "product_corrections": 0,
+      "vendor_inferred": 4323,
+      "entities_kept": 11285,
+      "entities_filtered": 4
+    },
+    "bert": {
+      "total_predictions": 13159,
+      "vendor_corrections": 130,
+      "product_corrections": 0,
+      "vendor_inferred": 8113,
+      "entities_kept": 13151,
+      "entities_filtered": 8
+    },
+    "securebert": {
+      "total_predictions": 13843,
+      "vendor_corrections": 591,
+      "product_corrections": 0,
+      "vendor_inferred": 5195,
+      "entities_kept": 13672,
+      "entities_filtered": 171
+    }
+  },
+  "cve_level_metrics": {
+    "spacy_enriched": {
+      "perfect_vendor": 2758,
+      "perfect_product": 2080,
+      "partial_vendor": 2860,
+      "partial_product": 2674,
+      "total": 3820,
+      "perfect_vendor_pct": 72.2,
+      "perfect_product_pct": 54.5,
+      "partial_vendor_pct": 74.9,
+      "partial_product_pct": 70.0
+    },
+    "bert_enriched": {
+      "perfect_vendor": 1879,
+      "perfect_product": 1889,
+      "partial_vendor": 2167,
+      "partial_product": 2519,
+      "total": 3820,
+      "perfect_vendor_pct": 49.2,
+      "perfect_product_pct": 49.5,
+      "partial_vendor_pct": 56.7,
+      "partial_product_pct": 65.9
+    },
+    "securebert_enriched": {
+      "perfect_vendor": 1316,
+      "perfect_product": 776,
+      "partial_vendor": 1573,
+      "partial_product": 1211,
+      "total": 3820,
+      "perfect_vendor_pct": 34.5,
+      "perfect_product_pct": 20.3,
+      "partial_vendor_pct": 41.2,
+      "partial_product_pct": 31.7
+    },
+    "llm_enriched": {
+      "perfect_vendor": 3251,
+      "perfect_product": 2555,
+      "partial_vendor": 3369,
+      "partial_product": 3224,
+      "total": 3820,
+      "perfect_vendor_pct": 85.1,
+      "perfect_product_pct": 66.9,
+      "partial_vendor_pct": 88.2,
+      "partial_product_pct": 84.4
+    }
+  },
+  "entity_level_metrics": {
+    "spacy_enriched": {
+      "total_evaluated": 3820,
+      "overall": {
+        "precision": 83.5,
+        "recall": 58.4,
+        "f1": 68.7,
+        "tp": 5704,
+        "fp": 1130,
+        "fn": 4059
+      },
+      "vendor": {
+        "precision": 83.6,
+        "recall": 71.8,
+        "f1": 77.3,
+        "tp": 2870,
+        "fp": 561,
+        "fn": 1129
+      },
+      "product": {
+        "precision": 83.3,
+        "recall": 49.2,
+        "f1": 61.8,
+        "tp": 2834,
+        "fp": 569,
+        "fn": 2930
+      }
+    },
+    "bert_enriched": {
+      "total_evaluated": 3820,
+      "overall": {
+        "precision": 60.3,
+        "recall": 50.1,
+        "f1": 54.7,
+        "tp": 4890,
+        "fp": 3220,
+        "fn": 4873
+      },
+      "vendor": {
+        "precision": 57.7,
+        "recall": 54.4,
+        "f1": 56.0,
+        "tp": 2177,
+        "fp": 1593,
+        "fn": 1822
+      },
+      "product": {
+        "precision": 62.5,
+        "recall": 47.1,
+        "f1": 53.7,
+        "tp": 2713,
+        "fp": 1627,
+        "fn": 3051
+      }
+    },
+    "securebert_enriched": {
+      "total_evaluated": 3820,
+      "overall": {
+        "precision": 44.4,
+        "recall": 28.9,
+        "f1": 35.0,
+        "tp": 2825,
+        "fp": 3535,
+        "fn": 6938
+      },
+      "vendor": {
+        "precision": 55.3,
+        "recall": 39.5,
+        "f1": 46.1,
+        "tp": 1579,
+        "fp": 1275,
+        "fn": 2420
+      },
+      "product": {
+        "precision": 35.5,
+        "recall": 21.6,
+        "f1": 26.9,
+        "tp": 1246,
+        "fp": 2260,
+        "fn": 4518
+      }
+    },
+    "llm_enriched": {
+      "overall": {
+        "precision": 83.6,
+        "recall": 73.9,
+        "f1": 78.5,
+        "tp": 6811,
+        "fp": 1334,
+        "fn": 2403
+      },
+      "vendor": {
+        "precision": 87.7,
+        "recall": 84.2,
+        "f1": 85.9,
+        "tp": 3369,
+        "fp": 472,
+        "fn": 630
+      },
+      "product": {
+        "precision": 80.0,
+        "recall": 66.0,
+        "f1": 72.3,
+        "tp": 3442,
+        "fp": 862,
+        "fn": 1773
+      }
+    }
+  },
+  "baseline_comparison": {
+    "spacy": {
+      "baseline_recall": 49.2,
+      "enriched_recall": 58.4,
+      "improvement": 9.2
+    },
+    "bert": {
+      "baseline_recall": 35.3,
+      "enriched_recall": 50.1,
+      "improvement": 14.8
+    },
+    "securebert": {
+      "baseline_recall": 18.2,
+      "enriched_recall": 28.9,
+      "improvement": 10.7
+    }
+  }
+}

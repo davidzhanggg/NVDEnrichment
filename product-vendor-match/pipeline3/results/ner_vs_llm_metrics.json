@@ -1,0 +1,209 @@
+{
+  "dataset": "Q2 2025",
+  "total_cves_evaluated": 3820,
+  "total_cves_in_dataset": 11696,
+  "cve_level_metrics": {
+    "spacy": {
+      "perfect_vendor": 1682,
+      "perfect_product": 2370,
+      "partial_vendor": 1729,
+      "partial_product": 2640,
+      "total": 3820,
+      "skipped_no_gt": 0,
+      "skipped_empty_gt": 7876,
+      "perfect_vendor_pct": 44.0,
+      "perfect_product_pct": 62.0,
+      "partial_vendor_pct": 45.3,
+      "partial_product_pct": 69.1
+    },
+    "bert": {
+      "perfect_vendor": 579,
+      "perfect_product": 2036,
+      "partial_vendor": 610,
+      "partial_product": 2446,
+      "total": 3820,
+      "skipped_no_gt": 0,
+      "skipped_empty_gt": 7876,
+      "perfect_vendor_pct": 15.2,
+      "perfect_product_pct": 53.3,
+      "partial_vendor_pct": 16.0,
+      "partial_product_pct": 64.0
+    },
+    "securebert": {
+      "perfect_vendor": 524,
+      "perfect_product": 780,
+      "partial_vendor": 576,
+      "partial_product": 1065,
+      "total": 3820,
+      "skipped_no_gt": 0,
+      "skipped_empty_gt": 7876,
+      "perfect_vendor_pct": 13.7,
+      "perfect_product_pct": 20.4,
+      "partial_vendor_pct": 15.1,
+      "partial_product_pct": 27.9
+    },
+    "llm_raw": {
+      "perfect_vendor": 2724,
+      "perfect_product": 2890,
+      "partial_vendor": 2836,
+      "partial_product": 3159,
+      "total": 3820,
+      "skipped_no_gt": 0,
+      "skipped_empty_gt": 7876,
+      "perfect_vendor_pct": 71.3,
+      "perfect_product_pct": 75.7,
+      "partial_vendor_pct": 74.2,
+      "partial_product_pct": 82.7
+    },
+    "llm_enriched": {
+      "perfect_vendor": 3251,
+      "perfect_product": 2960,
+      "partial_vendor": 3369,
+      "partial_product": 3227,
+      "total": 3820,
+      "skipped_no_gt": 0,
+      "skipped_empty_gt": 7876,
+      "perfect_vendor_pct": 85.1,
+      "perfect_product_pct": 77.5,
+      "partial_vendor_pct": 88.2,
+      "partial_product_pct": 84.5
+    }
+  },
+  "entity_level_metrics": {
+    "spacy": {
+      "total_evaluated": 3820,
+      "overall": {
+        "precision": 85.2,
+        "recall": 49.2,
+        "f1": 62.4,
+        "tp": 4530,
+        "fp": 785,
+        "fn": 4684
+      },
+      "vendor": {
+        "precision": 91.5,
+        "recall": 43.3,
+        "f1": 58.7,
+        "tp": 1730,
+        "fp": 161,
+        "fn": 2269
+      },
+      "product": {
+        "precision": 81.8,
+        "recall": 53.7,
+        "f1": 64.8,
+        "tp": 2800,
+        "fp": 624,
+        "fn": 2415
+      }
+    },
+    "bert": {
+      "total_evaluated": 3820,
+      "overall": {
+        "precision": 62.5,
+        "recall": 35.3,
+        "f1": 45.1,
+        "tp": 3249,
+        "fp": 1952,
+        "fn": 5965
+      },
+      "vendor": {
+        "precision": 72.6,
+        "recall": 15.3,
+        "f1": 25.2,
+        "tp": 610,
+        "fp": 230,
+        "fn": 3389
+      },
+      "product": {
+        "precision": 60.5,
+        "recall": 50.6,
+        "f1": 55.1,
+        "tp": 2639,
+        "fp": 1722,
+        "fn": 2576
+      }
+    },
+    "securebert": {
+      "total_evaluated": 3820,
+      "overall": {
+        "precision": 36.4,
+        "recall": 18.2,
+        "f1": 24.3,
+        "tp": 1681,
+        "fp": 2934,
+        "fn": 7533
+      },
+      "vendor": {
+        "precision": 53.0,
+        "recall": 14.5,
+        "f1": 22.8,
+        "tp": 581,
+        "fp": 515,
+        "fn": 3418
+      },
+      "product": {
+        "precision": 31.3,
+        "recall": 21.1,
+        "f1": 25.2,
+        "tp": 1100,
+        "fp": 2419,
+        "fn": 4115
+      }
+    },
+    "llm_raw": {
+      "total_evaluated": 3820,
+      "overall": {
+        "precision": 75.8,
+        "recall": 67.4,
+        "f1": 71.3,
+        "tp": 6207,
+        "fp": 1978,
+        "fn": 3007
+      },
+      "vendor": {
+        "precision": 74.6,
+        "recall": 70.9,
+        "f1": 72.7,
+        "tp": 2836,
+        "fp": 966,
+        "fn": 1163
+      },
+      "product": {
+        "precision": 76.9,
+        "recall": 64.6,
+        "f1": 70.2,
+        "tp": 3371,
+        "fp": 1012,
+        "fn": 1844
+      }
+    },
+    "llm_enriched": {
+      "total_evaluated": 3820,
+      "overall": {
+        "precision": 83.6,
+        "recall": 73.9,
+        "f1": 78.5,
+        "tp": 6811,
+        "fp": 1334,
+        "fn": 2403
+      },
+      "vendor": {
+        "precision": 87.7,
+        "recall": 84.2,
+        "f1": 85.9,
+        "tp": 3369,
+        "fp": 472,
+        "fn": 630
+      },
+      "product": {
+        "precision": 80.0,
+        "recall": 66.0,
+        "f1": 72.3,
+        "tp": 3442,
+        "fp": 862,
+        "fn": 1773
+      }
+    }
+  }
+}
