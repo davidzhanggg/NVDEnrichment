@@ -1,0 +1,191 @@
+{"cve": "CVE-2023-47466", "llm": {"tech_list": [{"vendor": "taglib", "product": "taglib"}]}, "enriched_decision": [{"vendor": "taglib", "product": "taglib"}]}
+{"cve": "CVE-2025-45333", "llm": {"tech_list": [{"vendor": "berkeley-abc", "product": "abc"}]}, "enriched_decision": [{"vendor": "abcd_community", "product": "abcd", "distance_score": 1.0}]}
+{"cve": "CVE-2025-4191", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "employee_record_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "employee_record_management_system"}]}
+{"cve": "CVE-2025-4163", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "land_record_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "land_record_system"}]}
+{"cve": "CVE-2025-6667", "llm": {"tech_list": [{"vendor": "code-projects", "product": "car_rental_system"}]}, "enriched_decision": [{"vendor": "anisha", "product": "car_rental_system", "distance_score": 0.0}]}
+{"cve": "CVE-2025-32176", "llm": {"tech_list": [{"vendor": "", "product": "GalleryCreator Gallery Blocks with Lightbox"}]}, "enriched_decision": [{"vendor": "", "product": "gallerycreator_gallery_blocks_with_lightbox", "distance_score": null}]}
+{"cve": "CVE-2025-3162", "llm": {"tech_list": [{"vendor": "internlm", "product": "lmdeploy"}]}, "enriched_decision": [{"vendor": "internlm", "product": "lmdeploy"}]}
+{"cve": "CVE-2025-2946", "llm": {"tech_list": [{"vendor": "postgresql", "product": "pgadmin"}]}, "enriched_decision": [{"vendor": "postgresql", "product": "pgadmin_4", "distance_score": 2}]}
+{"cve": "CVE-2024-45516", "llm": {"tech_list": [{"vendor": "synacor", "product": "zimbra_collaboration"}]}, "enriched_decision": [{"vendor": "atarim", "product": "visual_collaboration", "distance_score": 5.0}]}
+{"cve": "CVE-2025-6494", "llm": {"tech_list": [{"vendor": "sparklemotion", "product": "nokogiri"}]}, "enriched_decision": [{"vendor": "nokogiri", "product": "nokogiri", "distance_score": 0.0}]}
+{"cve": "CVE-2025-6916", "llm": {"tech_list": [{"vendor": "totolink", "product": "t6"}]}, "enriched_decision": [{"vendor": "totolink", "product": "t6"}]}
+{"cve": "CVE-2025-27556", "llm": {"tech_list": [{"vendor": "djangoproject", "product": "django"}]}, "enriched_decision": [{"vendor": "djangoproject", "product": "django"}]}
+{"cve": "CVE-2025-4208", "llm": {"tech_list": [{"vendor": "wordpress", "product": "nex-forms"}]}, "enriched_decision": [{"vendor": "basixonline", "product": "nex_forms", "distance_score": 1.0}]}
+{"cve": "CVE-2025-43026", "llm": {"tech_list": [{"vendor": "hp", "product": "support_assistant"}]}, "enriched_decision": [{"vendor": "hp", "product": "support_assistant"}]}
+{"cve": "CVE-2024-10306", "llm": {"tech_list": [{"vendor": "redhat", "product": "mod_proxy_cluster"}]}, "enriched_decision": [{"vendor": "modcluster", "product": "mod_proxy_cluster", "distance_score": 0.0}]}
+{"cve": "CVE-2025-27427", "llm": {"tech_list": [{"vendor": "apache", "product": "activemq_artemis"}]}, "enriched_decision": [{"vendor": "apache", "product": "activemq_artemis"}]}
+{"cve": "CVE-2025-5593", "llm": {"tech_list": [{"vendor": "freefloat", "product": "freefloat ftp server"}]}, "enriched_decision": [{"vendor": "freefloat", "product": "freefloat_ftp_server"}]}
+{"cve": "CVE-2025-3936", "llm": {"tech_list": [{"vendor": "tridium", "product": "niagara_framework"}, {"vendor": "tridium", "product": "niagara_enterprise_security"}]}, "enriched_decision": [{"vendor": "tridium", "product": "niagra_ax_framework", "distance_score": 3}, {"vendor": "tridium", "product": "niagara_enterprise_security"}]}
+{"cve": "CVE-2025-0129", "llm": {"tech_list": [{"vendor": "paloaltonetworks", "product": "prisma_access_browser"}]}, "enriched_decision": [{"vendor": "paloaltonetworks", "product": "prisma_access_browser", "distance_score": null}]}
+{"cve": "CVE-2023-47295", "llm": {"tech_list": [{"vendor": "ncr", "product": "terminal_handler"}]}, "enriched_decision": [{"vendor": "ncr", "product": "terminal_handler"}]}
+{"cve": "CVE-2025-32441", "llm": {"tech_list": [{"vendor": "rack", "product": "rack"}]}, "enriched_decision": [{"vendor": "rack", "product": "rack"}]}
+{"cve": "CVE-2024-13943", "llm": {"tech_list": [{"vendor": "tesla", "product": "model_s"}]}, "enriched_decision": [{"vendor": "tesla", "product": "model_s"}]}
+{"cve": "CVE-2025-45818", "llm": {"tech_list": [{"vendor": "slims", "product": "senayan_library_management_systems"}]}, "enriched_decision": [{"vendor": "slims", "product": "senayan_library_management_system", "distance_score": 1}]}
+{"cve": "CVE-2024-55651", "llm": {"tech_list": [{"vendor": "portabilis", "product": "i-educar"}]}, "enriched_decision": [{"vendor": "portabilis", "product": "i_educar", "distance_score": 1}]}
+{"cve": "CVE-2025-4253", "llm": {"tech_list": [{"vendor": "pcman", "product": "pcman ftp server"}]}, "enriched_decision": [{"vendor": "pcman_ftp_server_project", "product": "pcman_ftp_server", "distance_score": 0.0}]}
+{"cve": "CVE-2025-32754", "llm": {"tech_list": [{"vendor": "jenkins", "product": "ssh-agent"}]}, "enriched_decision": [{"vendor": "jenkins", "product": "ssh_agent", "distance_score": 1}]}
+{"cve": "CVE-2025-43595", "llm": {"tech_list": [{"vendor": "msp360", "product": "msp360_backup"}]}, "enriched_decision": [{"vendor": "dropouts", "product": "super_backup", "distance_score": 5.0}]}
+{"cve": "CVE-2025-41407", "llm": {"tech_list": [{"vendor": "zohocorp", "product": "manageengine_adaudit_plus"}]}, "enriched_decision": [{"vendor": "zohocorp", "product": "manageengine_adaudit_plus"}]}
+{"cve": "CVE-2025-3516", "llm": {"tech_list": [{"vendor": "simplelightbox", "product": "simple-lightbox"}]}, "enriched_decision": [{"vendor": "archetyped", "product": "simple_lightbox", "distance_score": 1.0}]}
+{"cve": "CVE-2022-4976", "llm": {"tech_list": [{"vendor": "cpan", "product": "archive-unzip-burst"}]}, "enriched_decision": [{"vendor": "cpan", "product": "archive-unzip-burst", "distance_score": null}]}
+{"cve": "CVE-2025-47612", "llm": {"tech_list": [{"vendor": "flowdee", "product": "clickwhale"}]}, "enriched_decision": [{"vendor": "flowdee", "product": "clickwhale"}]}
+{"cve": "CVE-2025-47153", "llm": {"tech_list": [{"vendor": "libuv", "product": "libuv"}, {"vendor": "nodejs", "product": "node.js"}]}, "enriched_decision": [{"vendor": "libuv", "product": "libuv"}, {"vendor": "nodejs", "product": "nodejs", "distance_score": 1}]}
+{"cve": "CVE-2025-22928", "llm": {"tech_list": [{"vendor": "os4ed", "product": "opensis"}]}, "enriched_decision": [{"vendor": "os4ed", "product": "opensis"}]}
+{"cve": "CVE-2025-4255", "llm": {"tech_list": [{"vendor": "pcman", "product": "pcman ftp server"}]}, "enriched_decision": [{"vendor": "pcman_ftp_server_project", "product": "pcman_ftp_server", "distance_score": 0.0}]}
+{"cve": "CVE-2025-4325", "llm": {"tech_list": [{"vendor": "mrcms", "product": "mrcms"}]}, "enriched_decision": [{"vendor": "mrcms", "product": "mrcms"}]}
+{"cve": "CVE-2025-4366", "llm": {"tech_list": [{"vendor": "cloudflare", "product": "pingora-proxy"}]}, "enriched_decision": [{"vendor": "cloudflare", "product": "pingora-proxy", "distance_score": null}]}
+{"cve": "CVE-2025-45614", "llm": {"tech_list": [{"vendor": "one", "product": "one"}]}, "enriched_decision": [{"vendor": "sonos", "product": "one", "distance_score": 0.0}]}
+{"cve": "CVE-2025-32105", "llm": {"tech_list": [{"vendor": "sangoma", "product": "img2020"}]}, "enriched_decision": [{"vendor": "sangoma", "product": "img2020"}]}
+{"cve": "CVE-2025-27194", "llm": {"tech_list": [{"vendor": "adobe", "product": "media_encoder"}]}, "enriched_decision": [{"vendor": "adobe", "product": "media_encoder"}]}
+{"cve": "CVE-2025-27193", "llm": {"tech_list": [{"vendor": "adobe", "product": "bridge"}]}, "enriched_decision": [{"vendor": "adobe", "product": "bridge"}]}
+{"cve": "CVE-2025-27196", "llm": {"tech_list": [{"vendor": "adobe", "product": "premiere_pro"}]}, "enriched_decision": [{"vendor": "adobe", "product": "premiere_pro"}]}
+{"cve": "CVE-2025-4749", "llm": {"tech_list": [{"vendor": "d-link", "product": "di-7003gv2"}]}, "enriched_decision": [{"vendor": "dlink", "product": "di_7003g", "distance_score": 3.0}]}
+{"cve": "CVE-2025-27198", "llm": {"tech_list": [{"vendor": "adobe", "product": "photoshop"}]}, "enriched_decision": [{"vendor": "adobe", "product": "photoshop"}]}
+{"cve": "CVE-2025-27195", "llm": {"tech_list": [{"vendor": "adobe", "product": "media_encoder"}]}, "enriched_decision": [{"vendor": "adobe", "product": "media_encoder"}]}
+{"cve": "CVE-2025-45615", "llm": {"tech_list": [{"vendor": "yaoqishan", "product": "yaoqishan"}]}, "enriched_decision": [{"vendor": "you_shang_project", "product": "you_shang", "distance_score": 4.0}]}
+{"cve": "CVE-2025-21915", "llm": {"tech_list": [{"vendor": "linux", "product": "linux_kernel"}]}, "enriched_decision": [{"vendor": "linux", "product": "linux_kernel"}]}
+{"cve": "CVE-2025-45618", "llm": {"tech_list": [{"vendor": "jeeweb", "product": "jeeweb-mybatis-springboot"}]}, "enriched_decision": [{"vendor": "jeeweb", "product": "jeeweb-mybatis-springboot", "distance_score": null}]}
+{"cve": "CVE-2025-45616", "llm": {"tech_list": [{"vendor": "brcc", "product": "brcc"}]}, "enriched_decision": [{"vendor": "apache", "product": "brpc", "distance_score": 1.0}]}
+{"cve": "CVE-2025-45617", "llm": {"tech_list": [{"vendor": "", "product": "production_ssm"}]}, "enriched_decision": [{"vendor": "hp", "product": "productcontext", "distance_score": 5.0}]}
+{"cve": "CVE-2025-23141", "llm": {"tech_list": [{"vendor": "linux", "product": "linux_kernel"}]}, "enriched_decision": [{"vendor": "linux", "product": "linux_kernel"}]}
+{"cve": "CVE-2025-4262", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "online_dj_booking_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "online_dj_booking_management_system"}]}
+{"cve": "CVE-2025-27709", "llm": {"tech_list": [{"vendor": "zohocorp", "product": "manageengine_adaudit_plus"}]}, "enriched_decision": [{"vendor": "zohocorp", "product": "manageengine_adaudit_plus"}]}
+{"cve": "CVE-2025-43548", "llm": {"tech_list": [{"vendor": "adobe", "product": "dimension"}]}, "enriched_decision": [{"vendor": "adobe", "product": "dimension"}]}
+{"cve": "CVE-2025-38104", "llm": {"tech_list": [{"vendor": "linux", "product": "linux_kernel"}]}, "enriched_decision": [{"vendor": "linux", "product": "linux_kernel"}]}
+{"cve": "CVE-2025-38575", "llm": {"tech_list": [{"vendor": "linux", "product": "linux_kernel"}]}, "enriched_decision": [{"vendor": "linux", "product": "linux_kernel"}]}
+{"cve": "CVE-2025-39688", "llm": {"tech_list": [{"vendor": "linux", "product": "linux_kernel"}]}, "enriched_decision": [{"vendor": "linux", "product": "linux_kernel"}]}
+{"cve": "CVE-2025-39930", "llm": {"tech_list": [{"vendor": "linux", "product": "linux_kernel"}]}, "enriched_decision": [{"vendor": "linux", "product": "linux_kernel"}]}
+{"cve": "CVE-2025-38240", "llm": {"tech_list": [{"vendor": "linux", "product": "linux_kernel"}]}, "enriched_decision": [{"vendor": "linux", "product": "linux_kernel"}]}
+{"cve": "CVE-2025-38637", "llm": {"tech_list": [{"vendor": "linux", "product": "linux_kernel"}]}, "enriched_decision": [{"vendor": "linux", "product": "linux_kernel"}]}
+{"cve": "CVE-2025-39728", "llm": {"tech_list": [{"vendor": "linux", "product": "linux_kernel"}]}, "enriched_decision": [{"vendor": "linux", "product": "linux_kernel"}]}
+{"cve": "CVE-2025-4263", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "online_dj_booking_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "online_dj_booking_management_system"}]}
+{"cve": "CVE-2025-40325", "llm": {"tech_list": [{"vendor": "linux", "product": "linux_kernel"}]}, "enriched_decision": [{"vendor": "linux", "product": "linux_kernel"}]}
+{"cve": "CVE-2025-38479", "llm": {"tech_list": [{"vendor": "linux", "product": "linux_kernel"}]}, "enriched_decision": [{"vendor": "linux", "product": "linux_kernel"}]}
+{"cve": "CVE-2025-4264", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "emergency_ambulance_hiring_portal"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "emergency_ambulance_hiring_portal"}]}
+{"cve": "CVE-2025-3583", "llm": {"tech_list": [{"vendor": "automattic", "product": "newsletter"}]}, "enriched_decision": [{"vendor": "knusperleicht", "product": "newsletter", "distance_score": 0.0}]}
+{"cve": "CVE-2025-4266", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "notice_board_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "notice_board_system"}]}
+{"cve": "CVE-2025-3056", "llm": {"tech_list": [{"vendor": "wordpress", "product": "download-manager"}]}, "enriched_decision": [{"vendor": "wordpress", "product": "wp_downloads_manager", "distance_score": 5}]}
+{"cve": "CVE-2025-3106", "llm": {"tech_list": [{"vendor": "la-studio", "product": "element-kit-for-elementor"}]}, "enriched_decision": [{"vendor": "la_studioweb", "product": "element_kit_for_elementor", "distance_score": 3.0}]}
+{"cve": "CVE-2025-4270", "llm": {"tech_list": [{"vendor": "totolink", "product": "a720r"}]}, "enriched_decision": [{"vendor": "totolink", "product": "a720r"}]}
+{"cve": "CVE-2024-45651", "llm": {"tech_list": [{"vendor": "ibm", "product": "sterling_connect:direct_web_services"}]}, "enriched_decision": [{"vendor": "ibm", "product": "sterling_connect_direct_web_services", "distance_score": 1}]}
+{"cve": "CVE-2025-3785", "llm": {"tech_list": [{"vendor": "d-link", "product": "dwr-m961"}]}, "enriched_decision": [{"vendor": "dlink", "product": "dwr_921", "distance_score": 3.0}]}
+{"cve": "CVE-2025-4267", "llm": {"tech_list": [{"vendor": "sourcecodester", "product": "stock_management_system"}]}, "enriched_decision": [{"vendor": "oretnom23", "product": "stock_management_system", "distance_score": 0.0}]}
+{"cve": "CVE-2025-2492", "llm": {"tech_list": [{"vendor": "asus", "product": "aicloud"}]}, "enriched_decision": [{"vendor": "asus", "product": "asus", "distance_score": 5}]}
+{"cve": "CVE-2024-49808", "llm": {"tech_list": [{"vendor": "ibm", "product": "sterling connect:direct web services"}]}, "enriched_decision": [{"vendor": "ibm", "product": "sterling_connect_direct_web_services", "distance_score": 1}]}
+{"cve": "CVE-2025-40364", "llm": {"tech_list": [{"vendor": "linux", "product": "linux_kernel"}]}, "enriched_decision": [{"vendor": "linux", "product": "linux_kernel"}]}
+{"cve": "CVE-2025-3789", "llm": {"tech_list": [{"vendor": "baseweb", "product": "jsite"}]}, "enriched_decision": [{"vendor": "jsite", "product": "jsite", "distance_score": 0.0}]}
+{"cve": "CVE-2025-3790", "llm": {"tech_list": [{"vendor": "baseweb", "product": "jsite"}]}, "enriched_decision": [{"vendor": "jsite", "product": "jsite", "distance_score": 0.0}]}
+{"cve": "CVE-2025-45042", "llm": {"tech_list": [{"vendor": "tenda", "product": "ac9"}]}, "enriched_decision": [{"vendor": "tenda", "product": "ac9"}]}
+{"cve": "CVE-2025-36528", "llm": {"tech_list": [{"vendor": "zohocorp", "product": "manageengine adaudit plus"}]}, "enriched_decision": [{"vendor": "zohocorp", "product": "manageengine_adaudit_plus"}]}
+{"cve": "CVE-2024-57230", "llm": {"tech_list": [{"vendor": "netgear", "product": "rax5"}]}, "enriched_decision": [{"vendor": "netgear", "product": "rax15", "distance_score": 1}]}
+{"cve": "CVE-2025-45322", "llm": {"tech_list": [{"vendor": "", "product": "kashipara Online Service Management Portal"}]}, "enriched_decision": [{"vendor": "", "product": "kashipara_online_service_management_portal", "distance_score": null}]}
+{"cve": "CVE-2025-29625", "llm": {"tech_list": [{"vendor": "astrolog", "product": "astrolog"}]}, "enriched_decision": [{"vendor": "phpscriptsnow", "product": "astrology", "distance_score": 1.0}]}
+{"cve": "CVE-2025-3792", "llm": {"tech_list": [{"vendor": "seacms", "product": "seacms"}]}, "enriched_decision": [{"vendor": "seacms", "product": "seacms"}]}
+{"cve": "CVE-2025-29686", "llm": {"tech_list": [{"vendor": "", "product": "oa system"}]}, "enriched_decision": [{"vendor": "aaluoxiang", "product": "oa_system", "distance_score": 0.0}]}
+{"cve": "CVE-2024-57232", "llm": {"tech_list": [{"vendor": "netgear", "product": "rax5"}]}, "enriched_decision": [{"vendor": "netgear", "product": "rax15", "distance_score": 1}]}
+{"cve": "CVE-2025-2950", "llm": {"tech_list": [{"vendor": "ibm", "product": "ibm i"}]}, "enriched_decision": [{"vendor": "ibm", "product": "ibm_db", "distance_score": 2}]}
+{"cve": "CVE-2025-27599", "llm": {"tech_list": [{"vendor": "element.io", "product": "Element X Android"}]}, "enriched_decision": [{"vendor": "element.io", "product": "element_x_android", "distance_score": null}]}
+{"cve": "CVE-2025-3791", "llm": {"tech_list": [{"vendor": "symisc", "product": "unqlite"}]}, "enriched_decision": [{"vendor": "alanclarke", "product": "urlite", "distance_score": 2.0}]}
+{"cve": "CVE-2025-5971", "llm": {"tech_list": [{"vendor": "code-projects", "product": "school_fees_payment_system"}]}, "enriched_decision": [{"vendor": "fabian", "product": "school_fees_payment_system", "distance_score": 0.0}]}
+{"cve": "CVE-2025-43903", "llm": {"tech_list": [{"vendor": "freedesktop", "product": "poppler"}]}, "enriched_decision": [{"vendor": "freedesktop", "product": "poppler"}]}
+{"cve": "CVE-2025-32953", "llm": {"tech_list": [{"vendor": "z80pack", "product": "z80pack"}]}, "enriched_decision": [{"vendor": "automattic", "product": "jetpack", "distance_score": 3.0}]}
+{"cve": "CVE-2025-2010", "llm": {"tech_list": [{"vendor": "automattic", "product": "jobwp"}]}, "enriched_decision": [{"vendor": "hmplugin", "product": "jobwp", "distance_score": 0.0}]}
+{"cve": "CVE-2025-1093", "llm": {"tech_list": [{"vendor": "wordpress", "product": "aihub"}]}, "enriched_decision": [{"vendor": "wordpress", "product": "sirius", "distance_score": 4}]}
+{"cve": "CVE-2025-3284", "llm": {"tech_list": [{"vendor": "automattic", "product": "user-registration-membership"}]}, "enriched_decision": [{"vendor": "wpeverest", "product": "user_registration_membership", "distance_score": 2.0}]}
+{"cve": "CVE-2025-1457", "llm": {"tech_list": [{"vendor": "wpelementpack", "product": "element_pack_addons_for_elementor"}]}, "enriched_decision": [{"vendor": "wpelementpack", "product": "element_pack_addons_for_elementor", "distance_score": null}]}
+{"cve": "CVE-2025-3216", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "e-diary_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "e_diary_management_system", "distance_score": 1}]}
+{"cve": "CVE-2025-3275", "llm": {"tech_list": [{"vendor": "themesflat", "product": "themesflat_addons_for_elementor"}]}, "enriched_decision": [{"vendor": "themesflat", "product": "themesflat_addons_for_elementor"}]}
+{"cve": "CVE-2025-3797", "llm": {"tech_list": [{"vendor": "seacms", "product": "seacms"}]}, "enriched_decision": [{"vendor": "seacms", "product": "seacms"}]}
+{"cve": "CVE-2024-57231", "llm": {"tech_list": [{"vendor": "netgear", "product": "rax5"}]}, "enriched_decision": [{"vendor": "netgear", "product": "rax15", "distance_score": 1}]}
+{"cve": "CVE-2025-3103", "llm": {"tech_list": [{"vendor": "clever", "product": "html5_radio_player_with_history_shoutcast_and_icecast_elementor_widget_addon"}]}, "enriched_decision": [{"vendor": "clever", "product": "html5_radio_player_with_history_shoutcast_and_icecast_elementor_widget_addon", "distance_score": null}]}
+{"cve": "CVE-2024-57229", "llm": {"tech_list": [{"vendor": "netgear", "product": "rax5"}]}, "enriched_decision": [{"vendor": "netgear", "product": "rax15", "distance_score": 1}]}
+{"cve": "CVE-2025-3809", "llm": {"tech_list": [{"vendor": "wordpress", "product": "debug-log-manager"}]}, "enriched_decision": [{"vendor": "bowo", "product": "debug_log_manager", "distance_score": 2.0}]}
+{"cve": "CVE-2021-4455", "llm": {"tech_list": [{"vendor": "wordpress", "product": "smart_product_review"}]}, "enriched_decision": [{"vendor": "wordpress", "product": "smart_product_review", "distance_score": null}]}
+{"cve": "CVE-2025-3661", "llm": {"tech_list": [{"vendor": "wordpress", "product": "sb_chart_block"}]}, "enriched_decision": [{"vendor": "poll_chart_block_project", "product": "poll_chart_block", "distance_score": 4.0}]}
+{"cve": "CVE-2025-3404", "llm": {"tech_list": [{"vendor": "wordpress", "product": "download-manager"}]}, "enriched_decision": [{"vendor": "wordpress", "product": "wp_downloads_manager", "distance_score": 5}]}
+{"cve": "CVE-2025-3798", "llm": {"tech_list": [{"vendor": "", "product": "wcms"}]}, "enriched_decision": [{"vendor": "wcms", "product": "wcms", "distance_score": 0.0}]}
+{"cve": "CVE-2025-3801", "llm": {"tech_list": [{"vendor": "songquanpeng", "product": "one-api"}]}, "enriched_decision": [{"vendor": "intel", "product": "oneapi", "distance_score": 1.0}]}
+{"cve": "CVE-2025-3799", "llm": {"tech_list": [{"vendor": "wcms", "product": "wcms"}]}, "enriched_decision": [{"vendor": "wcms", "product": "wcms"}]}
+{"cve": "CVE-2025-3802", "llm": {"tech_list": [{"vendor": "tenda", "product": "w12"}, {"vendor": "tenda", "product": "i24"}]}, "enriched_decision": [{"vendor": "tenda", "product": "i12", "distance_score": 1}, {"vendor": "tenda", "product": "i24"}]}
+{"cve": "CVE-2025-3806", "llm": {"tech_list": [{"vendor": "dazhouda", "product": "lecms"}]}, "enriched_decision": [{"vendor": "lecms", "product": "lecms", "distance_score": 0.0}]}
+{"cve": "CVE-2025-3807", "llm": {"tech_list": [{"vendor": "zhenfeng13", "product": "my-bbs"}]}, "enriched_decision": [{"vendor": "common1", "product": "moobbs", "distance_score": 2.0}]}
+{"cve": "CVE-2025-3805", "llm": {"tech_list": [{"vendor": "sarrionandia", "product": "tournatrack"}]}, "enriched_decision": [{"vendor": "bract", "product": "suntrack", "distance_score": 4.0}]}
+{"cve": "CVE-2025-3803", "llm": {"tech_list": [{"vendor": "tenda", "product": "w12"}, {"vendor": "tenda", "product": "i24"}]}, "enriched_decision": [{"vendor": "tenda", "product": "i12", "distance_score": 1}, {"vendor": "tenda", "product": "i24"}]}
+{"cve": "CVE-2025-3808", "llm": {"tech_list": [{"vendor": "zhenfeng13", "product": "my-bbs"}]}, "enriched_decision": [{"vendor": "common1", "product": "moobbs", "distance_score": 2.0}]}
+{"cve": "CVE-2025-29688", "llm": {"tech_list": [{"vendor": "", "product": "OA System"}]}, "enriched_decision": [{"vendor": "aaluoxiang", "product": "oa_system", "distance_score": 0.0}]}
+{"cve": "CVE-2022-47111", "llm": {"tech_list": [{"vendor": "7-zip", "product": "7-zip"}]}, "enriched_decision": [{"vendor": "7_zip", "product": "7_zip", "distance_score": 1.0}]}
+{"cve": "CVE-2022-47112", "llm": {"tech_list": [{"vendor": "7-zip", "product": "7-zip"}]}, "enriched_decision": [{"vendor": "7_zip", "product": "7_zip", "distance_score": 1.0}]}
+{"cve": "CVE-2025-3217", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "e-diary_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "e_diary_management_system", "distance_score": 1}]}
+{"cve": "CVE-2023-30421", "llm": {"tech_list": [{"vendor": "cesanta", "product": "mjson"}]}, "enriched_decision": [{"vendor": "cesanta", "product": "mjs", "distance_score": 2}]}
+{"cve": "CVE-2025-3220", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "e-diary_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "e_diary_management_system", "distance_score": 1}]}
+{"cve": "CVE-2025-43917", "llm": {"tech_list": [{"vendor": "pritunl", "product": "pritunl_client"}]}, "enriched_decision": [{"vendor": "pritunl", "product": "pritunl_client"}]}
+{"cve": "CVE-2025-3816", "llm": {"tech_list": [{"vendor": "westboy", "product": "cicadascms"}]}, "enriched_decision": [{"vendor": "westboy", "product": "cicadascms"}]}
+{"cve": "CVE-2025-3820", "llm": {"tech_list": [{"vendor": "tenda", "product": "w12"}, {"vendor": "tenda", "product": "i24"}]}, "enriched_decision": [{"vendor": "tenda", "product": "i12", "distance_score": 1}, {"vendor": "tenda", "product": "i24"}]}
+{"cve": "CVE-2025-4303", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "human_metapneumovirus_testing_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "human_metapneumovirus_testing_management_system"}]}
+{"cve": "CVE-2023-33770", "llm": {"tech_list": [{"vendor": "", "product": "Real Estate Management System"}]}, "enriched_decision": [{"vendor": "angeljudesuarez", "product": "real_estate_management_system", "distance_score": 0.0}]}
+{"cve": "CVE-2025-43918", "llm": {"tech_list": [{"vendor": "ssl.com", "product": "ssl.com"}]}, "enriched_decision": [{"vendor": "ask", "product": "ask_com", "distance_score": 3.0}]}
+{"cve": "CVE-2025-45820", "llm": {"tech_list": [{"vendor": "slims", "product": "senayan_library_management_systems"}]}, "enriched_decision": [{"vendor": "slims", "product": "senayan_library_management_system", "distance_score": 1}]}
+{"cve": "CVE-2025-4070", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "rail_pass_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "rail_pass_management_system"}]}
+{"cve": "CVE-2025-46346", "llm": {"tech_list": [{"vendor": "yeswiki", "product": "yeswiki"}]}, "enriched_decision": [{"vendor": "yeswiki", "product": "yeswiki"}]}
+{"cve": "CVE-2025-32390", "llm": {"tech_list": [{"vendor": "espo", "product": "espocrm"}]}, "enriched_decision": [{"vendor": "espocrm", "product": "espocrm", "distance_score": 0.0}]}
+{"cve": "CVE-2025-29154", "llm": {"tech_list": [{"vendor": "lemeconsultoria", "product": "hcm_galera.app"}]}, "enriched_decision": [{"vendor": "lemeconsultoria", "product": "hcm_galera.app", "distance_score": null}]}
+{"cve": "CVE-2025-5979", "llm": {"tech_list": [{"vendor": "code-projects", "product": "school_fees_payment_system"}]}, "enriched_decision": [{"vendor": "fabian", "product": "school_fees_payment_system", "distance_score": 0.0}]}
+{"cve": "CVE-2025-46717", "llm": {"tech_list": [{"vendor": "sudo-rs", "product": "sudo-rs"}]}, "enriched_decision": [{"vendor": "eudora", "product": "eudora", "distance_score": 3.0}]}
+{"cve": "CVE-2025-46610", "llm": {"tech_list": [{"vendor": "artec", "product": "ema_mail"}]}, "enriched_decision": [{"vendor": "emumail", "product": "emumail", "distance_score": 2.0}]}
+{"cve": "CVE-2025-4071", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "covid19_testing_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "covid19_testing_management_system"}]}
+{"cve": "CVE-2025-4072", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "online_nurse_hiring_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "online_nurse_hiring_system"}]}
+{"cve": "CVE-2025-46349", "llm": {"tech_list": [{"vendor": "yeswiki", "product": "yeswiki"}]}, "enriched_decision": [{"vendor": "yeswiki", "product": "yeswiki"}]}
+{"cve": "CVE-2025-3764", "llm": {"tech_list": [{"vendor": "sourcecodester", "product": "web-based_pharmacy_product_management_system"}]}, "enriched_decision": [{"vendor": "senior_walter", "product": "web_based_pharmacy_product_management_system", "distance_score": 1.0}]}
+{"cve": "CVE-2025-4175", "llm": {"tech_list": [{"vendor": "alanbinu007", "product": "spring-boot-advanced-projects"}]}, "enriched_decision": [{"vendor": "alanbinu007", "product": "spring-boot-advanced-projects", "distance_score": null}]}
+{"cve": "CVE-2025-45007", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "timetable_generator_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "time_table_generator_system", "distance_score": 1}]}
+{"cve": "CVE-2025-45864", "llm": {"tech_list": [{"vendor": "totolink", "product": "a3002r"}]}, "enriched_decision": [{"vendor": "totolink", "product": "a3002r"}]}
+{"cve": "CVE-2025-46350", "llm": {"tech_list": [{"vendor": "yeswiki", "product": "yeswiki"}]}, "enriched_decision": [{"vendor": "yeswiki", "product": "yeswiki"}]}
+{"cve": "CVE-2025-4074", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "curfew_e-pass_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "curfew_e_pass_management_system", "distance_score": 1}]}
+{"cve": "CVE-2025-45866", "llm": {"tech_list": [{"vendor": "totolink", "product": "a3002r"}]}, "enriched_decision": [{"vendor": "totolink", "product": "a3002r"}]}
+{"cve": "CVE-2025-46347", "llm": {"tech_list": [{"vendor": "yeswiki", "product": "yeswiki"}]}, "enriched_decision": [{"vendor": "yeswiki", "product": "yeswiki"}]}
+{"cve": "CVE-2025-3765", "llm": {"tech_list": [{"vendor": "sourcecodester", "product": "web-based_pharmacy_product_management_system"}]}, "enriched_decision": [{"vendor": "senior_walter", "product": "web_based_pharmacy_product_management_system", "distance_score": 1.0}]}
+{"cve": "CVE-2025-46549", "llm": {"tech_list": [{"vendor": "yeswiki", "product": "yeswiki"}]}, "enriched_decision": [{"vendor": "yeswiki", "product": "yeswiki"}]}
+{"cve": "CVE-2025-45009", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "park_ticketing_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "park_ticketing_management_system"}]}
+{"cve": "CVE-2025-45017", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "park_ticketing_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "park_ticketing_management_system"}]}
+{"cve": "CVE-2025-45011", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "park_ticketing_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "park_ticketing_management_system"}]}
+{"cve": "CVE-2025-45018", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "park_ticketing_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "park_ticketing_management_system"}]}
+{"cve": "CVE-2025-45015", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "park_ticketing_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "park_ticketing_management_system"}]}
+{"cve": "CVE-2025-4174", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "covid19_testing_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "covid19_testing_management_system"}]}
+{"cve": "CVE-2025-1732", "llm": {"tech_list": [{"vendor": "zyxel", "product": "usg_flex_h_series_uos_firmware"}]}, "enriched_decision": [{"vendor": "zyxel", "product": "usg_flex_h_series_uos_firmware", "distance_score": null}]}
+{"cve": "CVE-2025-45019", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "park_ticketing_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "park_ticketing_management_system"}]}
+{"cve": "CVE-2025-45010", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "park_ticketing_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "park_ticketing_management_system"}]}
+{"cve": "CVE-2025-43973", "llm": {"tech_list": [{"vendor": "osrg", "product": "gobgp"}]}, "enriched_decision": [{"vendor": "osrg", "product": "gobgp"}]}
+{"cve": "CVE-2025-45021", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "directory_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "directory_management_system"}]}
+{"cve": "CVE-2025-3838", "llm": {"tech_list": [{"vendor": "", "product": "OVA based connect component"}]}, "enriched_decision": [{"vendor": "", "product": "ova_based_connect_component", "distance_score": null}]}
+{"cve": "CVE-2025-47688", "llm": {"tech_list": [{"vendor": "saad_iqbal", "product": "advanced_file_manager"}]}, "enriched_decision": [{"vendor": "advancedfilemanager", "product": "advanced_file_manager", "distance_score": 0.0}]}
+{"cve": "CVE-2025-43916", "llm": {"tech_list": [{"vendor": "sonos", "product": "api.sonos.com"}]}, "enriched_decision": [{"vendor": "sonos", "product": "api.sonos.com", "distance_score": null}]}
+{"cve": "CVE-2025-4309", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "art_gallery_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "art_gallery_management_system"}]}
+{"cve": "CVE-2024-12863", "llm": {"tech_list": [{"vendor": "opentext", "product": "content_management_ce"}]}, "enriched_decision": [{"vendor": "vignette", "product": "content_management", "distance_score": 3.0}]}
+{"cve": "CVE-2025-3840", "llm": {"tech_list": [{"vendor": "", "product": "OVA based connect installer"}]}, "enriched_decision": [{"vendor": "", "product": "ova_based_connect_installer", "distance_score": null}]}
+{"cve": "CVE-2025-4077", "llm": {"tech_list": [{"vendor": "code-projects", "product": "school_billing_system"}]}, "enriched_decision": [{"vendor": "fabian", "product": "school_billing_system", "distance_score": 0.0}]}
+{"cve": "CVE-2025-2986", "llm": {"tech_list": [{"vendor": "ibm", "product": "maximo_asset_management"}]}, "enriched_decision": [{"vendor": "ibm", "product": "maximo_asset_management"}]}
+{"cve": "CVE-2025-4176", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "blood_bank_&_donor_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "blood_bank_donor_management_system", "distance_score": 2}]}
+{"cve": "CVE-2025-4312", "llm": {"tech_list": [{"vendor": "sourcecodester", "product": "advanced_web_store"}]}, "enriched_decision": [{"vendor": "donbermoy", "product": "advanced_web_store", "distance_score": 0.0}]}
+{"cve": "CVE-2025-43554", "llm": {"tech_list": [{"vendor": "adobe", "product": "substance3d-modeler"}]}, "enriched_decision": [{"vendor": "adobe", "product": "substance_3d_modeler", "distance_score": 2}]}
+{"cve": "CVE-2025-4313", "llm": {"tech_list": [{"vendor": "sourcecodester", "product": "advanced_web_store"}]}, "enriched_decision": [{"vendor": "donbermoy", "product": "advanced_web_store", "distance_score": 0.0}]}
+{"cve": "CVE-2025-4468", "llm": {"tech_list": [{"vendor": "sourcecodester", "product": "online_student_clearance_system"}]}, "enriched_decision": [{"vendor": "senior_walter", "product": "online_student_clearance_system", "distance_score": 0.0}]}
+{"cve": "CVE-2025-4470", "llm": {"tech_list": [{"vendor": "sourcecodester", "product": "online_student_clearance_system"}]}, "enriched_decision": [{"vendor": "senior_walter", "product": "online_student_clearance_system", "distance_score": 0.0}]}
+{"cve": "CVE-2025-4314", "llm": {"tech_list": [{"vendor": "sourcecodester", "product": "advanced_web_store"}]}, "enriched_decision": [{"vendor": "donbermoy", "product": "advanced_web_store", "distance_score": 0.0}]}
+{"cve": "CVE-2025-43553", "llm": {"tech_list": [{"vendor": "adobe", "product": "substance3d-modeler"}]}, "enriched_decision": [{"vendor": "adobe", "product": "substance_3d_modeler", "distance_score": 2}]}
+{"cve": "CVE-2025-4080", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "online_nurse_hiring_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "online_nurse_hiring_system"}]}
+{"cve": "CVE-2025-4169", "llm": {"tech_list": [{"vendor": "wordpress", "product": "posts_per_cat"}]}, "enriched_decision": [{"vendor": "wordpress", "product": "posts_per_cat", "distance_score": null}]}
+{"cve": "CVE-2025-29181", "llm": {"tech_list": [{"vendor": "foxcms", "product": "foxcms"}]}, "enriched_decision": [{"vendor": "foxcms", "product": "foxcms"}]}
+{"cve": "CVE-2025-46531", "llm": {"tech_list": [{"vendor": "ankurvishwakarma", "product": "wp_avcl_automation_helper"}]}, "enriched_decision": [{"vendor": "ankurvishwakarma", "product": "wp_avcl_automation_helper", "distance_score": null}]}
+{"cve": "CVE-2025-28146", "llm": {"tech_list": [{"vendor": "edimax", "product": "br-6478ac_v3"}]}, "enriched_decision": [{"vendor": "edimax", "product": "br_6478ac_v3", "distance_score": 1}]}
+{"cve": "CVE-2025-3730", "llm": {"tech_list": [{"vendor": "pytorch", "product": "pytorch"}]}, "enriched_decision": [{"vendor": "pytorch", "product": "pytorch"}]}
+{"cve": "CVE-2025-3837", "llm": {"tech_list": [{"vendor": "", "product": "OVA based connect component"}]}, "enriched_decision": [{"vendor": "", "product": "ova_based_connect_component", "distance_score": null}]}
+{"cve": "CVE-2025-43569", "llm": {"tech_list": [{"vendor": "adobe", "product": "substance3d_stager"}]}, "enriched_decision": [{"vendor": "adobe", "product": "substance_3d_stager", "distance_score": 1}]}
+{"cve": "CVE-2024-39730", "llm": {"tech_list": [{"vendor": "ibm", "product": "datacap_navigator"}]}, "enriched_decision": [{"vendor": "ibm", "product": "datacap_navigator"}]}
+{"cve": "CVE-2025-43570", "llm": {"tech_list": [{"vendor": "adobe", "product": "substance3d_stager"}]}, "enriched_decision": [{"vendor": "adobe", "product": "substance_3d_stager", "distance_score": 1}]}
+{"cve": "CVE-2025-43568", "llm": {"tech_list": [{"vendor": "adobe", "product": "substance3d_stager"}]}, "enriched_decision": [{"vendor": "adobe", "product": "substance_3d_stager", "distance_score": 1}]}
+{"cve": "CVE-2025-3941", "llm": {"tech_list": [{"vendor": "tridium", "product": "niagara_framework"}, {"vendor": "tridium", "product": "niagara_enterprise_security"}]}, "enriched_decision": [{"vendor": "tridium", "product": "niagra_ax_framework", "distance_score": 3}, {"vendor": "tridium", "product": "niagara_enterprise_security"}]}
+{"cve": "CVE-2025-43571", "llm": {"tech_list": [{"vendor": "adobe", "product": "substance3d_stager"}]}, "enriched_decision": [{"vendor": "adobe", "product": "substance_3d_stager", "distance_score": 1}]}
+{"cve": "CVE-2025-4913", "llm": {"tech_list": [{"vendor": "phpgurukul", "product": "auto_taxi_stand_management_system"}]}, "enriched_decision": [{"vendor": "phpgurukul", "product": "auto_taxi_stand_management_system"}]}
+{"cve": "CVE-2025-43572", "llm": {"tech_list": [{"vendor": "adobe", "product": "dimension"}]}, "enriched_decision": [{"vendor": "adobe", "product": "dimension"}]}
+{"cve": "CVE-2025-30177", "llm": {"tech_list": [{"vendor": "apache", "product": "camel"}]}, "enriched_decision": [{"vendor": "apache", "product": "camel"}]}
+{"cve": "CVE-2025-29868", "llm": {"tech_list": [{"vendor": "apache", "product": "answer"}]}, "enriched_decision": [{"vendor": "apache", "product": "answer"}]}

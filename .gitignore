@@ -5,6 +5,16 @@
 *.npy
 
 # Trained models / checkpoints
+cvss-prediction/results/pipeline1_models.pkl
+cvss-prediction/results/pipeline2_models.pkl
+product-vendor-match/pipeline1/results/pipeline1_tfidf_logreg.pkl
+product-vendor-match/pipeline1/results/pipeline1_v2.pkl
+product-vendor-match/pipeline1/results/pipeline1_v3_FULL_PARTIAL_scalability_analysis.pkl
+product-vendor-match/pipeline3/results/securebert_ner_results.pkl
+product-vendor-match/pipeline3/results/spacy_ner_results.pkl
+product-vendor-match/pipeline3/results/transformer-bert_ner_results.pkl
+product-vendor-match/pipeline3/ner_data.pkl
+
 product-vendor-match/pipeline3/ner_bert-base-uncased/
 product-vendor-match/pipeline3/ner_transformer_bert-base_model/
 product-vendor-match/pipeline3/ner_spacy_model/
@@ -18,10 +28,7 @@ CVE-Enricher/
 *.pt
 *.bin
 *.ckpt
-*.pkl
 *.model
 *.log
-*.jsonl
 *.json.gz
-*.csv
 checkpoints/

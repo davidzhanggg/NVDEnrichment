@@ -1,0 +1,6 @@
+Model,Overall_Precision,Overall_Recall,Overall_F1,Vendor_Precision,Vendor_Recall,Vendor_F1,Product_Precision,Product_Recall,Product_F1,Perfect_Vendor,Partial_Vendor,Perfect_Product,Partial_Product
+spaCy NER,85.2,49.2,62.4,91.5,43.3,58.7,81.8,53.7,64.8,44.0,45.3,62.0,69.1
+BERT NER,62.5,35.3,45.1,72.6,15.3,25.2,60.5,50.6,55.1,15.2,16.0,53.3,64.0
+SecureBERT NER,36.4,18.2,24.3,53.0,14.5,22.8,31.3,21.1,25.2,13.7,15.1,20.4,27.9
+LLM (raw),75.8,67.4,71.3,74.6,70.9,72.7,76.9,64.6,70.2,71.3,74.2,75.7,82.7
+LLM (enriched),83.6,73.9,78.5,87.7,84.2,85.9,80.0,66.0,72.3,85.1,88.2,77.5,84.5

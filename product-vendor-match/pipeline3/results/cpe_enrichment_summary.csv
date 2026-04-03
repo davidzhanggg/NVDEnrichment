@@ -1,0 +1,5 @@
+Model,Overall_Precision,Overall_Recall,Overall_F1,Vendor_Precision,Vendor_Recall,Vendor_F1,Product_Precision,Product_Recall,Product_F1,Perfect_Vendor,Partial_Vendor,Perfect_Product,Partial_Product,Vendor_Inferred,Vendor_Corrections
+spaCy + CPE,83.5,58.4,68.7,83.6,71.8,77.3,83.3,49.2,61.8,72.2,74.9,54.5,70.0,4323,233
+BERT + CPE,60.3,50.1,54.7,57.7,54.4,56.0,62.5,47.1,53.7,49.2,56.7,49.5,65.9,8113,130
+SecureBERT + CPE,44.4,28.9,35.0,55.3,39.5,46.1,35.5,21.6,26.9,34.5,41.2,20.3,31.7,5195,591
+LLM (enriched),83.6,73.9,78.5,87.7,84.2,85.9,80.0,66.0,72.3,85.1,88.2,66.9,84.4,N/A,N/A
