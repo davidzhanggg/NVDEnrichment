@@ -26,9 +26,11 @@ NVDEnrichment/
 |   |   ├── pipeline1_tfidf_LR_v1.ipynb                       # Initial pipeline
 │   │   ├── pipeline1_tfidf_LR_v2.ipynb                       # Best classification pipeline
 │   │   └── pipeline1_v3_FINAL_embeddings.ipynb               # SBERT + SGD variant
+│   │   └── results/
 │   ├── pipeline2/                                            # Hierarchical two-stage classification
 |   |   └── pipeline2_hierarchical.ipynb
 │   │   └── pipeline2_hierarchical_OPTIMIZED.ipynb            # Optimised version
+│   │   └── results/
 │   └── pipeline3/                                            # NER-based pipelines
 │       ├── ner_data_preparation.ipynb                        # Auto-annotation CPE
 │       ├── ner_spacy_baseline.ipynb                          # spaCy NER training
