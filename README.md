@@ -219,10 +219,10 @@ Not applicable — the pipeline is not included in this submission. See the Coal
 ---
 
 ## License
+Original project code owned by `davidzhanggg` is available under the MIT License. Separately owned contributions and third-party materials follow their respective terms. [LICENSE](LICENSE)
 
 The LLM enrichment pipeline used in this dissertation is proprietary to Coalition Inc.
 and is licensed under BSL 1.1 (Business Source License). Its source code is not
 included in this submission.
 
-All other code in this repository was written by the dissertation author and is
-available for academic use.
+All other code in this repository was written by the dissertation author and is available for academic use.
